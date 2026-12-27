@@ -209,7 +209,7 @@ def addDir(name,url,mode,iconimage,fanart,description):
         u=sys.argv[0]+"?url="+urllib.parse.quote_plus(url)+"&mode="+str(mode)+"&name="+urllib.parse.quote_plus(name)+"&iconimage="+urllib.parse.quote_plus(iconimage)+"&fanart="+urllib.parse.quote_plus(fanart)+"&description="+urllib.parse.quote_plus(description)
         ok=True
         liz=xbmcgui.ListItem(name)
-	liz.setArt({"icon": "DefaultFolder.png", "thumb": "DefaultFolder.png"})
+        liz.setArt({"icon": "DefaultFolder.png", "thumb": "DefaultFolder.png"})
         liz.setInfo( type="Video", infoLabels={ "Title": name, "Plot": description } )
         liz.setProperty( "Fanart_Image", fanart )
         if mode==90 :
